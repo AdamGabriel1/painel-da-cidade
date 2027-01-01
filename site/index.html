@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Dados públicos da cidade, com fonte e comparação." />
+    <title>Cidade em Dados</title>
+    <link rel="icon" href="icone.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="estilo.css" />
+  </head>
+  <body>
+    <header><div><strong><a href="./" id="marca">Cidade em Dados</a></strong></div></header>
+    <main>
+      <h1 id="titulo">Cidade em Dados</h1>
+      <p class="abertura">Os números da cidade, com a fonte de cada um.</p>
+      <div class="controles"><button type="button" id="csv" hidden>Baixar CSV</button></div>
+      <div id="conteudo" class="grade"><p role="status">Carregando…</p></div>
+    </main>
+    <footer>Projeto independente, feito com dados públicos. Não é um site da prefeitura. Os valores em reais não são corrigidos pela inflação.</footer>
+    <script type="module" src="painel.js"></script>
+  </body>
+</html>
